@@ -14,47 +14,44 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🚀 Lo que hago
+<img src="assets/title-services.svg" width="100%" alt="Lo que hago" />
 
 <div align="center">
 <img src="assets/services.svg" width="100%" alt="Desarrollo: aplicaciones web modernas, sistemas de gestión, APIs y servicios backend, soluciones Full Stack. Enfoque: escalabilidad, rendimiento, experiencia de usuario, productos digitales" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## ⚡ Stack
+<img src="assets/title-stack.svg" width="100%" alt="Stack" />
 
 <div align="center">
 <img src="assets/stack.svg" width="100%" alt="Next.js, React, TypeScript, Node.js, Express, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Git, GitHub, Postman" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 📌 Actualmente
+<img src="assets/title-now.svg" width="100%" alt="Actualmente" />
 
 <div align="center">
 <img src="assets/now.svg" width="760" alt="Construyendo proyectos Full Stack, diseñando arquitecturas escalables, creando componentes reutilizables y explorando nuevas tecnologías" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## ⭐ Proyectos destacados
+<img src="assets/title-projects.svg" width="100%" alt="Proyectos destacados" />
 
 <div align="center">
 <img src="assets/projects.svg" width="100%" alt="Proyectos destacados: Systems, Web, Prebuilt e Innovations" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
-## 📊 GitHub
+<img src="assets/title-github.svg" width="100%" alt="GitHub" />
 
 <div align="center">
-
-<img height="165" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=GeeDash&show_icons=true&hide_border=true&bg_color=0d1513&title_color=7ee05a&icon_color=7ee05a&text_color=e6edf3&ring_color=7ee05a" />
-<img height="165" alt="Lenguajes principales" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeeDash&layout=compact&hide_border=true&bg_color=0d1513&title_color=7ee05a&text_color=e6edf3" />
-
+<img src="assets/github-stats.svg" width="100%" alt="Estadísticas de GitHub: repositorios, estrellas, commits, seguidores, actividad y lenguajes" />
 </div>
 
 <br/>
