@@ -18,30 +18,9 @@
 
 ## 🚀 Lo que hago
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**💻 Desarrollo**
-
-- Aplicaciones web modernas
-- Sistemas de gestión
-- APIs y servicios backend
-- Soluciones Full Stack
-
-</td>
-<td width="50%" valign="top">
-
-**🎯 Enfoque**
-
-- Escalabilidad
-- Rendimiento
-- Experiencia de usuario
-- Productos digitales
-
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/services.svg" width="100%" alt="Desarrollo: aplicaciones web modernas, sistemas de gestión, APIs y servicios backend, soluciones Full Stack. Enfoque: escalabilidad, rendimiento, experiencia de usuario, productos digitales" />
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -63,12 +42,9 @@
 
 ## ⭐ Proyectos destacados
 
-| Proyecto | Descripción |
-| :-- | :-- |
-| 🚀 **Systems** | Sistemas web, paneles administrativos y soluciones empresariales |
-| 🌐 **Web** | Landing pages, catálogos y sitios web profesionales |
-| 🧩 **Prebuilt** | Componentes, animaciones y recursos reutilizables |
-| 💡 **Innovations** | Ideas, experimentos y productos digitales propios |
+<div align="center">
+<img src="assets/projects.svg" width="100%" alt="Proyectos destacados: Systems, Web, Prebuilt e Innovations" />
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
